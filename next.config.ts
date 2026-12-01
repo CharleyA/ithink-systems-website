@@ -21,6 +21,16 @@ const nextConfig: NextConfig = {
       },
     },
   },
+
+  async redirects() {
+    return [
+      {
+        source: "/case-studies/ipsas-demo-school-accounting-finance-platform",
+        destination: "/case-studies/schoolbooks-school-management-platform",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

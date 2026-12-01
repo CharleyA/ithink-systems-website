@@ -264,8 +264,8 @@ export const caseStudies: CaseStudy[] = [
     image: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070&auto=format&fit=crop'
   },
   {
-    slug: 'ipsas-demo-school-accounting-finance-platform',
-    title: 'IPSAS Demo — School Accounting & Finance Platform',
+    slug: 'schoolbooks-school-management-platform',
+    title: 'SchoolBooks — School Management Platform',
     client: 'iThink Systems',
     industry: 'Education',
     services: ['Web Development', 'Custom SaaS', 'Accounting Systems'],
@@ -273,24 +273,24 @@ export const caseStudies: CaseStudy[] = [
     location: 'Zimbabwe',
     status: 'Live',
     featured: false,
-    summary: 'Design and development of a school accounting and finance demo platform showcasing digital financial management for educational institutions.',
+    summary: 'A school management platform covering the learner register, billing and receipting, sponsorships, purchases, reports, roles, and IPSAS-style fund accounting.',
     challenge: [
-      'Need for a practical demonstration platform tailored to school finance operations.',
-      'Requirement for a clear and professional interface to showcase accounting workflows for educational institutions.',
-      'Need for a web-based system that demonstrates modern school financial management capabilities.'
+      'Need for a practical demonstration of school management, from the learner register through billing and reporting.',
+      'Requirement for a clear interface that shows how finance, sponsorships, and purchases fit together for a school.',
+      'Need for a web-based system that demonstrates role-based access and IPSAS-style fund accounting.'
     ],
     solution: [
-      'Developed a web-based school accounting and finance demo platform for institutional use cases.',
-      'Structured the platform to showcase finance, accounting, and reporting workflows relevant to schools.',
-      'Implemented an accessible and professional interface suitable for demonstrations and stakeholder engagement.'
+      'Developed SchoolBooks as a school management platform for educational institutions.',
+      'Structured the demo around the learner register, billing and receipting, sponsorships, purchases, reports, and staff roles.',
+      'Implemented IPSAS-style fund accounting so finance teams can see how school funds are tracked and reported.'
     ],
     outcomes: [
-      'Provided a practical platform for demonstrating school finance digitisation.',
-      'Improved the presentation of iThink Systems\' accounting capabilities for the education sector.',
+      'Provided a practical platform for demonstrating school management and finance workflows.',
+      'Improved the presentation of iThink Systems\' school management capabilities, including IPSAS-style fund accounting.',
       'Created a strong demo foundation for product discussions, onboarding, and stakeholder presentations.'
     ],
     techStack: ['Next.js', 'React', 'Tailwind CSS'],
-    links: [{ label: 'Visit Website', url: 'https://ipsas-demo.ithinksys.co.zw/' }],
+    links: [{ label: 'Visit Website', url: 'https://schoolbooks-demo.ithinksys.co.zw' }],
     image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=2070&auto=format&fit=crop'
   },
   {

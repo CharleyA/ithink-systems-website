@@ -179,13 +179,13 @@ curl -fsS -H "Authorization: Bearer $CMS_API_TOKEN" \
 
 ```json
 {
-  "name": "School Books",
+  "name": "SchoolBooks",
   "slug": "school-books",
-  "tagline": "IPSAS school accounting",
+  "tagline": "School management with IPSAS-style fund accounting",
   "description": "School accounting for finance teams.",
   "audience": "Schools and school finance teams",
   "status": "Demo",
-  "demoUrl": "https://ipsas-demo.ithinksys.co.zw",
+  "demoUrl": "https://schoolbooks-demo.ithinksys.co.zw",
   "image": "/images/products/school-books.jpg",
   "sortOrder": 1
 }
